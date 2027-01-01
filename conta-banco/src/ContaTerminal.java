@@ -23,12 +23,11 @@ public class ContaTerminal {
 
     
         System.out.println("Olá " + nomeCliente + " " + sobrenomeCliente  + ", obrigado por criar uma conta em nosso banco!");
-        System.out.println("Seu número de conta: " + numeroDaConta);
-        System.out.println("Sua agência é: " + agenciaBancaria);
-        System.out.println("Você tem R$ " + saldoBancario + " disponível para saque");
+        System.out.println("Seu número de conta: " + numeroDaConta + ".");
+        System.out.println("Sua agência é: " + agenciaBancaria + ".");
+        System.out.println("Você tem R$ " + saldoBancario + " disponível para saque.");
 
         scanner.close();
     }
-
 }
 
